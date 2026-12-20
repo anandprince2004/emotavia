@@ -58,7 +58,7 @@ pip install -r requirements.txt
 
 Click to watch the demo!
 <div align="center">
-  <a href="https://docs.google.com/videos/d/1mI3me8E2V2IRBOlHUXxHf1hxezMOpSr6FSIxaja0Nw0/edit?usp=drive_link">
+  <a href="https://drive.google.com/file/d/1oDWekVNkZ8AbJ5Rs9uKDP8SZjthFtBVo/view?usp=drive_link">
     <img src="assets/demo.png" alt="Click to Watch" style="width:100%;">
   </a>
 </div>
